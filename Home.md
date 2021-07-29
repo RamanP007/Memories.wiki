@@ -1,5 +1,8 @@
 **Welcome to the Memories wiki!**
 
+
+![](x-special/nautilus-clipboard copy file:///home/fuhrer-king/Pictures/Pic%201.png)
+
 ![Demo 1](https://ibb.co/ZYsqb39)
 
 
